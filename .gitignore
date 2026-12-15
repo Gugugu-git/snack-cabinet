@@ -1,0 +1,54 @@
+# ---- 依赖与构建产物 ----
+node_modules/
+dist/
+build/
+.target/
+target/
+*.jar
+*.war
+
+# ---- 运行日志与临时文件 ----
+*.log
+logs/
+npm-debug.log*
+yarn-error.log*
+
+# ---- 环境与本地数据 ----
+.env
+.env.local
+*.local
+data/
+redis-win64/
+redis-data/
+mysql-data/
+*.rdb
+*.aof
+
+# ---- 压缩包（源码包不入库）----
+*.zip
+*.tar
+*.tar.gz
+*.rar
+*.7z
+
+# ---- IDE / 编辑器 ----
+.idea/
+.vscode/
+*.iml
+*.ipr
+*.iws
+.settings/
+.project
+.classpath
+*.swp
+*~
+
+# ---- 系统文件 ----
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ---- 测试与覆盖率 ----
+coverage/
+.nyc_output/
+surefire-reports/
